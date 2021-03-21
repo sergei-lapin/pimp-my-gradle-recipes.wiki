@@ -1,1 +1,1 @@
-This is the ongoing guide to boost the performance of gradle build (currently only from the perspective of an Android developer)
+This is the ongoing guide to boost the performance of Gradle builds (currently only from the perspective of an Android developer)
