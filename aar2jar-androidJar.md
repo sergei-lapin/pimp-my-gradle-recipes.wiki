@@ -1,1 +1,0 @@
-This is the page related to the aar2jar + androidJar approach in order to reduce your build times
